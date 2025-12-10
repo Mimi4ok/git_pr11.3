@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\pr11.3\\gitpr11.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{820676B2-A9BC-4DB5-A0AD-77CB626AC0BF}|..\\UnitTest1\\UnitTest1.vcxproj|D:\\university\\pr11.3\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB482DD4-C591-4157-90DE-F75233687F5D}|gitpr11.3.vcxproj|D:\\university\\pr11.3\\gitpr11.3\\gitpr11.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EB482DD4-C591-4157-90DE-F75233687F5D}|gitpr11.3.vcxproj|solutionrelative:gitpr11.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB482DD4-C591-4157-90DE-F75233687F5D}|gitpr11.3.vcxproj|D:\\university\\pr11.3\\gitpr11.3\\t.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EB482DD4-C591-4157-90DE-F75233687F5D}|gitpr11.3.vcxproj|solutionrelative:t.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "D:\\university\\pr11.3\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "D:\\university\\pr11.3\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-10T05:17:59.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "t.txt",
+              "DocumentMoniker": "D:\\university\\pr11.3\\gitpr11.3\\t.txt",
+              "RelativeDocumentMoniker": "t.txt",
+              "ToolTip": "D:\\university\\pr11.3\\gitpr11.3\\t.txt",
+              "RelativeToolTip": "t.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-10T05:15:16.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "gitpr11.3.cpp",
+              "DocumentMoniker": "D:\\university\\pr11.3\\gitpr11.3\\gitpr11.3.cpp",
+              "RelativeDocumentMoniker": "gitpr11.3.cpp",
+              "ToolTip": "D:\\university\\pr11.3\\gitpr11.3\\gitpr11.3.cpp",
+              "RelativeToolTip": "gitpr11.3.cpp",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-10T05:06:40.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

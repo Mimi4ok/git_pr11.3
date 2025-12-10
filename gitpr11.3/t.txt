@@ -1,0 +1,8 @@
+Ivanov I.I. 5 4 3 5 5
+Petrov P.P. 5 5 5 5 5
+Sidorov S.S. 2 3 4 5 5
+Kovalenko K.K. 3 3 4 5 5
+Shevchenko S.S. 2 2 3 4 5
+Bondarenko B.B. 5 5 5 5 5
+Melnyk M.M. 4 4 4 4 4
+Tymoshenko T.T. 2 5 3 4 2
